@@ -25,11 +25,12 @@ author_profile: true
 
 ## 近期工作论文
 
-1. **Aiming High, Falling Short: Experimental Evidence on How Goal Rank Feedback Affects Goal-Setting and Productivity**（与 Lin Jing、Jing Li 合作）。[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6006394)，2026。
-2. **Can LLM Agents Recognize Demographic Heterogeneity in Economic Games?**（与 Zebang Deng、Rosemarie Nagel、Tong Zhang 合作）。[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5197303)，2025。
-3. **Negative Framing of Public Goods Contributions with Heterogeneous Endowments**（与 Yexin Zhou、Xinyu Li 合作），2023。如需全文，请邮件联系。
-4. **Alternative Rebate Rules in Enhancing Large-Group Threshold Public Goods Provision: Experimental Investigation Via Belief and Conditional Strategy**（与 Zhi Li、Yun Wang 合作）。[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4187988)，2022。
-5. **Risk Aversion in the Small: Loss Aversion, Probability Weighting, and the Rabin's Critique**。[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2858124)，2020。
+1. **Transparency Through Rumor**（与 Senran Lin 合作）。[PDF](/files/transparency-through-rumor.pdf)，2026。
+2. **Aiming High, Falling Short: Experimental Evidence on How Goal Rank Feedback Affects Goal-Setting and Productivity**（与 Lin Jing、Jing Li 合作）。[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6006394)，2026。
+3. **Can LLM Agents Recognize Demographic Heterogeneity in Economic Games?**（与 Zebang Deng、Rosemarie Nagel、Tong Zhang 合作）。[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5197303)，2025。
+4. **Negative Framing of Public Goods Contributions with Heterogeneous Endowments**（与 Yexin Zhou、Xinyu Li 合作），2023。如需全文，请邮件联系。
+5. **Alternative Rebate Rules in Enhancing Large-Group Threshold Public Goods Provision: Experimental Investigation Via Belief and Conditional Strategy**（与 Zhi Li、Yun Wang 合作）。[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4187988)，2022。
+6. **Risk Aversion in the Small: Loss Aversion, Probability Weighting, and the Rabin's Critique**。[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2858124)，2020。
 
 ## 奖项、科研资助与学术服务
 
